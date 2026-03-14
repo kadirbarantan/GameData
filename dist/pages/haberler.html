@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+  
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>GameData</title>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="title" content="AdminLTE | Dashboard v2" />
+    <meta name="author" content="ColorlibHQ" />
+    <meta
+      name="description"
+      content="AdminLTE is a Free Bootstrap 5 Admin Dashboard, 30 example pages using Vanilla JS."
+    />
+    <meta
+      name="keywords"
+      content="bootstrap 5, bootstrap, bootstrap 5 admin dashboard, bootstrap 5 dashboard, bootstrap 5 charts, bootstrap 5 calendar, bootstrap 5 datepicker, bootstrap 5 tables, bootstrap 5 datatable, vanilla js datatable, colorlibhq, colorlibhq dashboard, colorlibhq admin dashboard"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5.0.12/index.css"
+      integrity="sha256-tXJfXfp6Ewt1ilPzLDtQnJV4hclT9XuaZUKyUvmyr+Q="
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/overlayscrollbars@2.10.1/styles/overlayscrollbars.min.css"
+      integrity="sha256-tZHrRjVqNSRyWg2wbppGnT833E/Ys0DHWGwT04GiqQg="
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      integrity="sha256-9kPW/n5nn53j4WMRYAxe9c1rCY96Oogo/MKSVdKzPmI="
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="../../dist/css/adminlte.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/apexcharts@3.37.1/dist/apexcharts.css"
+      integrity="sha256-4MX+61mt9NVvvuPjUWdUdyfZfxSB1/Rf9WtqRHgG5S0="
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css-dosya/style.css">
+
+    <style>
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+
+  </head>
+  <body class="layout-fixed sidebar-expand-lg bg-body-tertiary">
+
+    <div id="loading-screen" style="
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(34, 34, 34, 0.6 );
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-size: 24px;
+      z-index: 9999;
+    ">
+      <img src="resimler/game-controller.png" style="width:100px; height:100px; animation: spin 2s linear infinite;" alt="">
+    </div>
+
+    <div class="app-wrapper">
+
+      <aside class="app-sidebar bg-body-secondary shadow" data-bs-theme="dark">
+        
+        <div class="sidebar-brand">
+          
+          <a href="./index.html" class="brand-link">
+            
+            <img
+              src="resimler/analogo.png"
+              alt="AdminLTE Logo"
+              class=""
+            />
+
+          </a>
+          
+        </div>
+
+         <div class="sidebar-wrapper">
+          <nav class="mt-2">
+            
+            <ul
+              class="nav sidebar-menu flex-column"
+              data-lte-toggle="treeview"
+              role="menu"
+              data-accordion="false"
+            >
+              <li class="nav-item">
+                <a href="index.html" class="nav-link">
+                  <ion-icon name="home-outline"></ion-icon>
+                  <p>Anasayfa</p>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="oyunlar.html" class="nav-link">
+                  <ion-icon name="people-outline"></ion-icon>
+                  <p>Oyunlar</p>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="#" class="nav-link">
+                  <ion-icon name="cash-outline"></ion-icon>
+                  <p>
+                    İstatislikler
+                    <i class="nav-arrow bi bi-chevron-right"></i>
+                  </p>
+                </a>
+                <ul class="nav nav-treeview">
+                  <li class="nav-item">
+                    <a href="sayfa0.html" class="nav-link">
+                      <i class="nav-icon bi bi-circle"></i>
+                      <p>Oyun Trendleri</p>
+                    </a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="sayfa1.html" class="nav-link">
+                      <i class="nav-icon bi bi-circle"></i>
+                      <p>Oyun Performansı Analizi</p>
+                    </a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="sayfa2.html" class="nav-link">
+                      <i class="nav-icon bi bi-circle"></i>
+                      <p></p>Gelir ve Platform Analizi
+                    </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="nav-item">
+                <a href="haberler.html" class="nav-link">
+                  <ion-icon name="bar-chart-outline"></ion-icon>
+                  <p>
+                    Haberler
+                    <i class="nav-arrow bi bi-chevron-right"></i>
+                  </p>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="geri_bildirim.html" class="nav-link">
+                  <ion-icon name="newspaper-outline"></ion-icon>
+                  <p>
+                    Geri Bildirim
+                    <i class="nav-arrow bi bi-chevron-right"></i>
+                  </p>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a href="login.html" class="nav-link">
+                  <ion-icon name="exit-outline"></ion-icon>
+                  <p>Çıkış</p>
+                </a>
+              </li>
+
+            </ul>
+            
+          </nav>
+        </div>
+        
+      </aside>
+      
+          <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div id="slider" class="carousel slide" data-bs-ride="carousel" style="margin-top: 20px; margin-bottom: 20px;" >
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#slider" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#slider" data-bs-slide-to="1" ></button>
+                            <button type="button" data-bs-target="#slider" data-bs-slide-to="2" ></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <a href="https://youtu.be/QdBZY2fkU-0?si=gULGjFzWBHMtb_OG" target="_blank"><img src="resimler/slider1.jpg" alt="slider 1" class="d-block w-100" style="height: 300px;"></a>
+                            </div>
+                            <div class="carousel-item">
+                                <a href="https://youtu.be/7OnjwJAVfe8?si=7MFfBE7YEB_JnEpn " target="_blank"><img src="resimler/rdrrrr.jpeg" alt="slider 2" class="d-block w-100"  style="height: 300px;"></a>
+                            </div>
+                            <div class="carousel-item">
+                                <a href="https://youtu.be/zqLy6pPmupo?si=_mLBX9QTRAKKYpdX" target="_blank"><img src="resimler/calllll.jpeg" alt="slider 3" class="d-block w-100"  style="height: 300px;"></a>
+                            </div>
+                        </div>
+                        <button type="button" class="carousel-control-prev" data-bs-target="#slider" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button type="button" class="carousel-control-next" data-bs-target="#slider" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                     </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-4">
+                    <div class="card h-100">
+        <img src="resimler/gta6.jpeg" class="card-img-top" alt="Haber 3" style="height: 200px;">
+        <div class="card-body">
+          <p class="card-text">"Rockstar Games, uzun süredir beklenen GTA VI'nın 2025’te piyasaya sürüleceğini açıkladı. Yeni oyun; gelişmiş grafikler, devasa bir harita ve çift ana karakterle oyunseverlere heyecan dolu anlar yaşatacak."</p>
+        </div>
+      </div>
+                </div>
+                <div class="col-4">
+                    <div class="card h-100">
+        <img src="resimler/WhatsApp Image 2025-05-21 at 21.47.08.jpeg" class="card-img-top" alt="Haber 3" style="height: 200px;">
+        <div class="card-body">
+          <p class="card-text" style="font-size: 13px;">"Gaziantep FK bu sene şampiyonlar liginde mücadele edecek.Ligde son 2 sezondur harika performans serrgileyen ancak şampiyon olamayan Şahinler bu sezonu Süper Lig'de 2.bitirmişlerdi.Play-Off'larda Curly FC ile karşılaşan temsilcimiz toplam 7-2 gibi net bir skorla rakibini turnuvanın dışına itti.Kulüp başkanı Kadir Baran TAN'ın maç sonu yaptığı röportajda bir gün ellerinde o kupayı görmek ve ANNNEEEE!! diye kameralara bağırmayı hayal ettiğini söyledi."</p>
+        </div>
+      </div>
+                </div>
+                <div class="col-4">
+                    <div class="card h-100">
+        <img src="resimler/pubg.jpeg" class="card-img-top" alt="Haber 3" style="height: 200px;">
+        <div class="card-body">
+          <p class="card-text">"PUBG, yeni haritası 'Desert Storm' ile oyunculara nefes kesici bir deneyim sunuyor. Güncelleme sonrası grafikler geliştirildi, silah dengeleri değişti. Oyuncular yenilikleri büyük heyecanla karşıladı.".</p>
+        </div>
+      </div>
+                </div>
+            </div>
+            
+          </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/overlayscrollbars@2.10.1/browser/overlayscrollbars.browser.es6.min.js"
+      integrity="sha256-dghWARbRe2eLlIJ56wNB+b760ywulqK3DzZYEpsg2fQ="
+      crossorigin="anonymous"
+    ></script>
+    
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+      integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+      crossorigin="anonymous"
+    ></script>
+    
+    <script src="../../dist/js/adminlte.js"></script>
+    
+    <script>
+      const SELECTOR_SIDEBAR_WRAPPER = '.sidebar-wrapper';
+      const Default = {
+        scrollbarTheme: 'os-theme-light',
+        scrollbarAutoHide: 'leave',
+        scrollbarClickScroll: true,
+      };
+      document.addEventListener('DOMContentLoaded', function () {
+        const sidebarWrapper = document.querySelector(SELECTOR_SIDEBAR_WRAPPER);
+        if (sidebarWrapper && typeof OverlayScrollbarsGlobal?.OverlayScrollbars !== 'undefined') {
+          OverlayScrollbarsGlobal.OverlayScrollbars(sidebarWrapper, {
+            scrollbars: {
+              theme: Default.scrollbarTheme,
+              autoHide: Default.scrollbarAutoHide,
+              clickScroll: Default.scrollbarClickScroll,
+            },
+          });
+        }
+      });
+    </script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/apexcharts@3.37.1/dist/apexcharts.min.js"
+      integrity="sha256-+vh8GkaU7C9/wbSLIcwq82tQ2wTf44aOHA8HlBMwRI8="
+      crossorigin="anonymous"
+    ></script>
+    <script>
+
+      //-----------------------
+      
+      //-----------------------
+
+      const sales_chart_options = {
+        series: [
+          {
+            name: 'Digital Goods',
+            data: [28, 48, 40, 19, 86, 27, 90],
+          },
+          {
+            name: 'Electronics',
+            data: [65, 59, 80, 81, 56, 55, 40],
+          },
+        ],
+        chart: {
+          height: 180,
+          type: 'area',
+          toolbar: {
+            show: false,
+          },
+        },
+        legend: {
+          show: false,
+        },
+        colors: ['#0d6efd', '#20c997'],
+        dataLabels: {
+          enabled: false,
+        },
+        stroke: {
+          curve: 'smooth',
+        },
+        xaxis: {
+          type: 'datetime',
+          categories: [
+            '2023-01-01',
+            '2023-02-01',
+            '2023-03-01',
+            '2023-04-01',
+            '2023-05-01',
+            '2023-06-01',
+            '2023-07-01',
+          ],
+        },
+        tooltip: {
+          x: {
+            format: 'MMMM yyyy',
+          },
+        },
+      };
+
+      const sales_chart = new ApexCharts(
+        document.querySelector('#sales-chart'),
+        sales_chart_options,
+      );
+      sales_chart.render();
+
+      //---------------------------
+      
+      //---------------------------
+
+      function createSparklineChart(selector, data) {
+        const options = {
+          series: [{ data }],
+          chart: {
+            type: 'line',
+            width: 150,
+            height: 30,
+            sparkline: {
+              enabled: true,
+            },
+          },
+          colors: ['var(--bs-primary)'],
+          stroke: {
+            width: 2,
+          },
+          tooltip: {
+            fixed: {
+              enabled: false,
+            },
+            x: {
+              show: false,
+            },
+            y: {
+              title: {
+                formatter: function (seriesName) {
+                  return '';
+                },
+              },
+            },
+            marker: {
+              show: false,
+            },
+          },
+        };
+
+        const chart = new ApexCharts(document.querySelector(selector), options);
+        chart.render();
+      }
+
+      const table_sparkline_1_data = [25, 66, 41, 89, 63, 25, 44, 12, 36, 9, 54];
+      const table_sparkline_2_data = [12, 56, 21, 39, 73, 45, 64, 52, 36, 59, 44];
+      const table_sparkline_3_data = [15, 46, 21, 59, 33, 15, 34, 42, 56, 19, 64];
+      const table_sparkline_4_data = [30, 56, 31, 69, 43, 35, 24, 32, 46, 29, 64];
+      const table_sparkline_5_data = [20, 76, 51, 79, 53, 35, 54, 22, 36, 49, 64];
+      const table_sparkline_6_data = [5, 36, 11, 69, 23, 15, 14, 42, 26, 19, 44];
+      const table_sparkline_7_data = [12, 56, 21, 39, 73, 45, 64, 52, 36, 59, 74];
+
+      createSparklineChart('#table-sparkline-1', table_sparkline_1_data);
+      createSparklineChart('#table-sparkline-2', table_sparkline_2_data);
+      createSparklineChart('#table-sparkline-3', table_sparkline_3_data);
+      createSparklineChart('#table-sparkline-4', table_sparkline_4_data);
+      createSparklineChart('#table-sparkline-5', table_sparkline_5_data);
+      createSparklineChart('#table-sparkline-6', table_sparkline_6_data);
+      createSparklineChart('#table-sparkline-7', table_sparkline_7_data);
+
+      //-------------
+      
+      //-------------
+
+      const pie_chart_options = {
+        series: [700, 500, 400, 600, 300, 100],
+        chart: {
+          type: 'donut',
+        },
+        labels: ['Chrome', 'Edge', 'FireFox', 'Safari', 'Opera', 'IE'],
+        dataLabels: {
+          enabled: false,
+        },
+        colors: ['#0d6efd', '#20c997', '#ffc107', '#d63384', '#6f42c1', '#adb5bd'],
+      };
+
+      const pie_chart = new ApexCharts(document.querySelector('#pie-chart'), pie_chart_options);
+      pie_chart.render();
+
+      //-----------------
+      
+      //-----------------
+    </script>
+
+    <script>
+    
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('loading-screen').style.display = 'none';
+        document.getElementById('page-content').style.display = 'block';
+      }, 1000); // 3000 milliseconds = 3 seconds
+    });
+  </script>
+    
+  </body>
+  
+</html>

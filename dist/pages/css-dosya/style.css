@@ -1,0 +1,144 @@
+.background-wallpaper2 {
+  position: fixed;  /* Sabit arka plan */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  z-index: -1; /* İçeriğin önünde olmasını sağla */
+}
+
+.background-wallpaper2 .background-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  object-fit: cover; /* Videonun alanı kaplamasını sağlar */
+}
+.login-box {
+  margin-left: -1000px; /* Formu sola 1000px kaydırır */
+}
+.register-box {
+  margin-left: -1000px; /* Formu sola 1000px kaydırır */
+}
+
+.card, .login-card-body {
+  background-color: rgba(0, 0, 0, 0.75);/* Yarı saydam siyah */
+  color: #eee; /* Açık yazı rengi */
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(231, 76, 60, 0.7); /* Hafif kırmızı glow efekti */
+}
+
+input.form-control {
+  background-color: rgba(255, 255, 255, 0.1); /* Açık siyah arka plan */
+  color: #eee;
+  border: 1px solid #e74c3c;
+}
+
+input.form-control::placeholder {
+  color: #bbb;
+}
+
+.btn-primary {
+  background-color: #e74c3c; /* Parlak kırmızı */
+  border-color: #e74c3c;
+  color: white;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: #c0392b; /* Koyu kırmızı */
+  border-color: #c0392b;
+}
+.register-card-body {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(8px) !important;
+  border: 1px solid #ff4c4c !important;
+  color: #ff4c4c !important;
+}
+.anasayfa_background{
+    background-image: url(../resimler/depositphotos_249066518-stock-photo-dark-red-hexagon-background-and.jpg)
+}
+.app-wrapper {
+  display: flex;
+  height: 100vh; /* tam ekran yüksekliği */
+}
+
+.app-sidebar {
+  width: 250px; /* sidebar genişliği */
+  flex-shrink: 0;
+}
+
+.app-main {
+  flex-grow: 1;
+  padding: 20px;
+  background: #f8f9fa; /* isteğe göre arkaplan */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero {
+  margin-left: 0px; /* Solda navbar varsa genişliğini buraya yaz */
+  height: 100vh;
+  width: 100%;
+  background: url('../resimler/depositphotos_249066518-stock-photo-dark-red-hexagon-background-and.jpg') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.6); /* Arka plan karartması */
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.buttons .btn {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 12px 24px;
+  background-color: crimson;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.buttons .btn:hover {
+  background-color: darkred;
+}
+
+.sidebar-wrapper {
+    background-color: #100000;
+}
+.sidebar-brand{
+    background-color: #100000;
+}
+.sidebar-wrapper p{
+    color: white;
+}
+
